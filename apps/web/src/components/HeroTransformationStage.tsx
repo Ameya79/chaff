@@ -274,7 +274,7 @@ export function HeroTransformationStage() {
       <header className="grain-cover">
         <div className="grain-copy">
           <h1>The first draft<br /><em>is for editing.</em></h1>
-          <p>Give your coding agent a frontend field guide. Chaff walks smaller models through the details of type, layout and interaction, one screen at a time.</p>
+          <p>A frontend field guide for smaller coding models. Refine type, layout and interaction one screen at a time.</p>
           <Link href="/install" className="grain-cta">Get the guide <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 16 15 5M5 5h10v10" stroke="currentColor" strokeWidth="2" /></svg></Link>
         </div>
         <svg className="grain-print" viewBox="0 0 340 240" aria-hidden="true" focusable="false">
@@ -462,7 +462,7 @@ export function HeroTransformationStage() {
             </div>
 
             {viewMode === 'curtain' && (
-              <label className="inline-flex items-center gap-2.5 cursor-pointer font-mono text-xs text-[var(--text-dim)]">
+              <label className="desktop-wipe-control inline-flex items-center gap-2.5 cursor-pointer font-mono text-xs text-[var(--text-dim)]">
                 <span className="sr-only">Reveal crafted output percentage</span>
                 <input
                   type="range"
@@ -517,6 +517,9 @@ export function HeroTransformationStage() {
               </div>
 
               {viewMode === 'curtain' && (
+                <input className="phone-wipe-control" type="range" aria-label="Before preview width" min={0} max={100} value={wipePercent} onChange={event => setWipePercent(Number(event.target.value))} />
+              )}
+              {viewMode === 'curtain' && (
                 <div
                   className="pointer-events-none absolute top-0 bottom-0 z-20 w-[2px] bg-[var(--accent)]"
                   style={{ left: `${effectiveBeforePct}%` }}
@@ -532,7 +535,8 @@ export function HeroTransformationStage() {
 
           {/* Clean Rule Pills + Score Telemetry */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1 font-mono text-xs">
-            <div className="flex flex-wrap items-center gap-1.5 min-w-0">
+            <label className="phone-rule-choice"><span>Rule</span><select value={activeTell.id} onChange={event => setActiveTellId(event.target.value)}>{project.tells.map(tell => <option key={tell.id} value={tell.id}>{tell.ruleId}</option>)}</select></label>
+            <div className="desktop-rule-choices flex flex-wrap items-center gap-1.5 min-w-0">
               {project.tells.map((t) => {
                 const active = t.id === activeTell.id;
                 return (
