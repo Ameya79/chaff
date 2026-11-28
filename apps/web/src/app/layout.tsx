@@ -18,7 +18,7 @@ const jetbrainsMono = JetBrains_Mono({
   variable: '--font-jetbrains',
 });
 
-export const metadata = { metadataBase: siteUrl };
+export const metadata = { metadataBase: siteUrl, verification: { google: "8VloNPk7vdTnnOUBoNUVCvYdM3BeHPAbQwBPnncN3sw" } };
 
 export default function RootLayout({
   children,

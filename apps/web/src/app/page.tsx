@@ -27,9 +27,10 @@ export default function HomePage() {
           <div className="space-y-3 max-w-xl">
 
             <h2 className="font-display text-[var(--text-main)]">
-              Support Chaff.
+              How do you de-slop an AI-generated frontend?
             </h2>
-            <p>Use Chaff with smaller models in Codex, Claude Code, Antigravity, Windsurf, or Cursor. If the guide improves a real screen, star the project on GitHub.</p>
+            <p>Start with the decision your visitor needs to make. Replace placeholder copy with real product details, group the controls around that decision, and try the main action on a phone. Whether you wrote the components yourself or started with a component from 21st.dev, Chaff helps your coding agent review the finished screen.</p>
+            <p><Link href="/rules" className="ink-link">Explore the frontend design rules</Link> or <Link href="/gallery" className="ink-link">see the redesign examples</Link>.</p>
           </div>
 
           <div className="flex flex-wrap items-center gap-3 shrink-0">
