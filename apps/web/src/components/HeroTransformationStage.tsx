@@ -273,8 +273,8 @@ export function HeroTransformationStage() {
     >
       <header className="grain-cover">
         <div className="grain-copy">
-          <h1>The first draft<br /><em>is for editing.</em></h1>
-          <p>A frontend field guide for smaller coding models. Refine type, layout and interaction one screen at a time.</p>
+          <h1>Give the screen<br /><em>some character.</em></h1>
+          <p>Give your coding agent one GitHub link to refine the layout, type and details of your frontend.</p>
           <Link href="/install" className="grain-cta">Get the guide <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 16 15 5M5 5h10v10" stroke="currentColor" strokeWidth="2" /></svg></Link>
         </div>
         <svg className="grain-print" viewBox="0 0 340 240" aria-hidden="true" focusable="false">
@@ -291,7 +291,7 @@ export function HeroTransformationStage() {
           </g>
           <path d="M32 218L128 30M128 222L210 55M215 218L285 98" stroke="currentColor" fill="none" />
         </svg>
-        <a className="grain-evidence" href="https://github.com/Ameya79/chaff/tree/main/bench/trials/print-booking"><strong>3 viewport widths</strong><span>One booking flow tested with GPT-5.6 Luna. Read the trial ↗</span></a>
+
       </header>
       <div className="specimen-heading">
         <h2>Inside the edit</h2>
@@ -576,6 +576,7 @@ export function HeroTransformationStage() {
           <p className="text-xs text-[var(--text-dim)] font-sans">{activeTell.note}</p>
         </div>
       </div>
+      <a className="trial-footnote" href="https://github.com/Ameya79/chaff/tree/main/bench/trials/print-booking">Read the GPT-5.6 Luna booking trial <span aria-hidden="true">↗</span></a>
     </section>
   );
 }

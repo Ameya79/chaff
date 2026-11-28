@@ -33,13 +33,13 @@ export default function OpenGraphImage() {
             fontWeight: 600,
           }}
         >
-          <span>CHAFF PROTOCOL · LEVELS 1–3</span>
+          <span>Chaff</span>
           <span style={{ color: '#4F5A51' }}>72 RULES</span>
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '940px' }}>
           <div style={{ fontSize: '82px', fontWeight: 600, lineHeight: 1.04, letterSpacing: '-0.04em' }}>
-            Frontend craft for coding agents.
+            Give the screen some character.
           </div>
           <div style={{ fontSize: '28px', color: '#4F5A51', lineHeight: 1.4 }}>
             One GitHub link gives your agent a design brief, visual references and a browser check.
@@ -56,7 +56,7 @@ export default function OpenGraphImage() {
             fontSize: '22px',
           }}
         >
-          <span style={{ color: '#1F6843', fontWeight: 600 }}>Identity Lock · Tailored Questions</span>
+          <span style={{ color: '#1F6843', fontWeight: 600 }}>Open-source frontend field guide</span>
           <span style={{ color: '#141A15' }}>github.com/Ameya79/chaff</span>
         </div>
       </div>

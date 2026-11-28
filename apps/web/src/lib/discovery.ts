@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-export const siteUrl = new URL(process.env.CHAFF_SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? 'https://' + process.env.VERCEL_PROJECT_PRODUCTION_URL : 'https://chaff.dev'));
+export const siteUrl = new URL(process.env.CHAFF_SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? 'https://' + process.env.VERCEL_PROJECT_PRODUCTION_URL : 'https://chaff-ai.vercel.app'));
 export const repository = 'https://github.com/Ameya79/chaff';
 
 export const pages = {

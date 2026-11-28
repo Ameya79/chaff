@@ -886,13 +886,7 @@ input[type='range']::-moz-range-thumb {
   .grain-cta:is(:hover,:focus-visible) svg { transform:translate(2px,-2px); }
 }
 
-.grain-evidence {
-  position:relative; grid-column:1/-1; display:flex; flex-wrap:wrap;
-  align-items:baseline; gap:.45rem 1.25rem; margin-top:2rem; padding-top:1rem;
-  border-top:1px solid #809586; color:#f1f2ec; min-height:44px;
-}
-.grain-evidence strong { font:normal 1.5rem Georgia,serif; }
-.grain-evidence span { font-size:.82rem; text-decoration:underline; text-underline-offset:.2em; }
+.trial-footnote { display:inline-flex; align-items:center; min-height:44px; gap:.5rem; color:var(--accent); text-decoration:underline; text-underline-offset:.2em; }
 .specimen-stage { height:32rem; grid-template-rows:minmax(0,1fr); }
 .specimen-stage > div:not([aria-hidden]) { min-height:0; overflow:auto; scrollbar-width:thin; }
 .before-portfolio h3 { text-align:center; letter-spacing:.04em; }
@@ -900,9 +894,9 @@ input[type='range']::-moz-range-thumb {
 .before-console .console-summary { border:1px solid #a3afc7; border-radius:2px; }
 .slop-specimen-shell .slop-pill-badge { border:1px dashed currentColor; }
 @media(max-width:740px) {
-  .grain-print { bottom:auto; top:2rem; right:-5%; width:25%; }
-  .grain-copy h1 { max-width:80%; }
-  .grain-copy p { max-width:36ch; }
+  .grain-print { top:auto; bottom:1.1rem; right:1.25rem; width:clamp(3rem,14vw,5.75rem); transform:none; }
+  .grain-copy h1 { max-width:100%; font-size:clamp(2.55rem,10vw,4.1rem); }
+  .grain-copy p { max-width:32ch; margin:1.15rem 0 1.7rem; font-size:1rem; line-height:1.5; }
   .specimen-stage { height:clamp(27rem,76svh,32rem); }
 }
 @media(prefers-reduced-motion:no-preference) {
