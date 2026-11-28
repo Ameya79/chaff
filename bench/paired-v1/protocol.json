@@ -1,0 +1,14 @@
+{
+  "guideCommit": "1246209ef38f71faa0b7a86228c07df26439aff0",
+  "models": ["gpt-5.6-luna", "gpt-6-luna", "Gemini 3.8 Flash (low)", "Gemini 4 Hydrogen"],
+  "repetitions": 3,
+  "minutes": 20,
+  "widths": [320, 390, 1440],
+  "brief": "Redesign the working index.html for its audience. Preserve the supplied records, ink and paper colors, and selection and confirmation behavior. Make the main decision clear on a phone and a desktop. Deliver the working page in index.html with self-contained assets.",
+  "cases": [
+    {"id":"ferry","title":"West Reach crossings","audience":"Foot passengers choosing an island crossing","items":["Bramble / 08:10","Alder / 12:40","Wren / 16:20"],"action":"Reserve crossing","ink":"#183846","paper":"#f8f3e9"},
+    {"id":"linen","title":"Selvedge linen counter","audience":"Quilters ordering a fabric sample","items":["Flax / 180 gsm","Indigo / 230 gsm","Sorrel / 210 gsm"],"action":"Request sample","ink":"#503448","paper":"#f9f2e4"},
+    {"id":"kiln","title":"East Yard firing desk","audience":"Workshop operators acknowledging a kiln inspection","items":["Bay A / 680 C","Bay B / 920 C","Bay C / 340 C"],"action":"Acknowledge inspection","ink":"#313928","paper":"#f1f3e6"}
+  ],
+  "review": "Blind condition and model. For hierarchy, typography, brand fit, domain-specific detail and mobile composition, record a visible observation and pass or repair. Meet the showcase rubric only with all five passes, successful keyboard and pointer tasks, preserved colors, no horizontal overflow and complete captures. Compare paired screenshots with wins, ties and losses. Keep failed attempts in coverage."
+}

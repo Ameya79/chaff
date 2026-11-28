@@ -14,7 +14,7 @@ https://github.com/Ameya79/chaff
 
 **Agent entry point:** Follow the [autonomous runbook](docs/link-run.md). With the URL alone, improve the primary public route. Add a route or brief if you want a different scope.
 
-[Live showcase](https://chaff-ai.vercel.app/) · [Contribute](CONTRIBUTING.md) · [MIT license](LICENSE)
+[Live showcase](https://chaff-ai.vercel.app/) · [Model benchmark](bench/paired-v1/) · [Support Chaff with a GitHub star](https://github.com/Ameya79/chaff#start-of-content)
 
 ## See the target
 
