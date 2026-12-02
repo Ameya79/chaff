@@ -50,4 +50,6 @@ The link workflow needs no Chaff installation. Visual verification requires a pr
 | [Reference fixtures](fixtures) | Small projects with known audit findings |
 | [Model evaluation](bench/model-trial.md) | A repeatable comparison of the same model with and without Chaff |
 
+[![Featured on Benchtop Labs](https://benchtoplabs.vercel.app/api/badge/chaff?style=featured)](https://benchtoplabs.vercel.app/p/chaff)
+
 Maintained by **Ameya Kulkarni**. [GitHub](https://github.com/Ameya79) · [LinkedIn](https://www.linkedin.com/in/ameya-kulkarni-a31b74246)
